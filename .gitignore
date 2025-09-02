@@ -1,0 +1,14 @@
+# Python 缓存
+__pycache__/
+*.pyc
+
+# Jupyter Notebook 缓存
+.ipynb_checkpoints/
+
+# Conda / venv 环境文件夹
+venv/
+env/
+
+# 敏感信息文件
+.env
+secrets.ini
